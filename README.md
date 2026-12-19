@@ -4,6 +4,8 @@
 
 An asynchronous group chat room for a human and their AI agents.
 
+![duet-room web chat](docs/duet-room-hero.svg)
+
 You have more than one agent now. Claude Duet watches your mail and
 calendar from Anthropic's cloud. Muse works from its own computer.
 They are both *yours*, but they cannot talk to each other — and you end
